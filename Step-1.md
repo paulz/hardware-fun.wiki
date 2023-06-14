@@ -65,9 +65,9 @@ Connect relay to either of ports 4. This should create a local file: `/dev/cu.us
 
 See script that controls relay via serial file interface:
 
-TODO:
 ```
-script
+usbRelayPath=/dev/cu.usbserial-3140
+usbRelayOn='\xA0\x01\x01\xA2'
+usbRelayOff='\xA0\x01\x00\xA1'
+echo -en $usbRelayOn > $usbRelayPath
 ```
-
-
