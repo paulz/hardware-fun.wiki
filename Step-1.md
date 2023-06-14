@@ -52,11 +52,7 @@ https://www.smart-prototyping.com/USB-Relay-1-Channel
 Connect USB-A power cable from Impulse pack to either of ports 3 of the hub. 
 See script that turns On and Off of port 3 power:
 
-TODO:
-```
-script
-```
-
+https://github.com/paulz/hardware-fun/blob/bfe046ce55c849a3397843ce95daace165f6542c/control-device.zsh#L5-L9
 
 Connect relay to either of ports 4. This should create a local file: `/dev/cu.usbserial-3140`. Connecting relay to the incorrect port 3, will create file `/dev/cu.usbserial-3130` and script won't work.
 
