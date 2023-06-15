@@ -6,6 +6,6 @@ Welcome to the hardware-fun wiki!
 1. Assert – verify the result.
 
 
-[[Step 1]] - Control hardware
-Step 2 - Program hardware (upload firmware)
-Step 3 - Measure output from hardware
+1. [[Step 1]] - Control hardware
+1. Step 2 - Program hardware (upload firmware)
+1. Step 3 - Measure output from hardware
