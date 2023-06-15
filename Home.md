@@ -8,5 +8,5 @@ Welcome to the hardware-fun wiki!
 ### Three steps
 
 1. [[Step 1]] - Control hardware
-1. Step 2 - Program hardware (upload firmware)
+1. Step 2 - Program hardware (upload firmware) - show demo
 1. Step 3 - Measure output from hardware
