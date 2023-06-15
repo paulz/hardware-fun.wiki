@@ -73,3 +73,5 @@ echo -en $usbRelayOn > $usbRelayPath
 sleep 2
 echo -en $usbRelayOff > $usbRelayPath
 ```
+
+demo pre soldered relay to the button wiring
